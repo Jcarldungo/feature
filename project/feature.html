@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Feature: RibSarap</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+    .gallery, .videos {
+        display: grid;
+        gap: 20px;
+        padding: 40px;
+    }
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .videos {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.videos h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #2e3b1f;
+}
+    .gallery img, iframe, video {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+    .intro {
+        text-align: center;
+        padding: 20px 40px;
+        max-width: 900px;
+        margin: auto;
+    }
+    .cta {
+        background: #a83232;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 1.2em;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <img src="images/logo" alt="RibSarap Logo" />
+      <div>
+        <h1>RibSarap</h1>
+        <p class="tagline">Ribs · Steaks · Wings</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+    </nav>
+</header>
+
+<div class="intro">
+    <h2>Experience RibSarap</h2>
+    <p>See why customers keep coming back! Our fall-off-the-bone ribs, sizzling steaks, and crispy wings aren’t just food — they’re an experience.</p>
+</div>
+
+<section id="gallery" class="gallery">
+    <img src="images/ribs1.jpg" alt="RibSarap BBQ Ribs">
+    <img src="images/steak.jpg" alt="Sizzling Steak">
+    <img src="images/wings.jpg" alt="Crispy Chicken Wings">
+    <img src="images/bbqribs.jpg" alt="BBQ Platter">
+    <img src="images/storefront.jpg" alt="RibSarap Storefront">
+</section>
+
+<section id="videos" class="videos">
+  <h2>Watch RibSarap in Action</h2>
+
+  <!-- TikTok Embed #1 -->
+  <blockquote class="tiktok-embed" 
+    cite="https://www.tiktok.com/@ribsarap/video/7305060655382465797" 
+    data-video-id="7305060655382465797" 
+    style="max-width: 605px; min-width: 325px; margin: auto; margin-bottom: 40px;">
+    <section>
+      <a target="_blank" title="RibSarap" href="https://www.tiktok.com/@ribsarap">@ribsarap</a>
+      <p>Signature BBQ ribs cooked to perfection — fall‑off‑the‑bone goodness!</p>
+    </section>
+  </blockquote>
+
+  <!-- TikTok Embed #2 -->
+  <blockquote class="tiktok-embed" 
+    cite="https://www.tiktok.com/@ribsarap/video/7467533264605940999" 
+    data-video-id="7467533264605940999" 
+    style="max-width: 605px; min-width: 325px; margin: auto;">
+    <section>
+      <a target="_blank" title="RibSarap" href="https://www.tiktok.com/@ribsarap">@ribsarap</a>
+      <p>Another mouth‑watering RibSarap creation — freshly grilled and ready to serve!</p>
+    </section>
+  </blockquote>
+
+</section>
+
+<!-- TikTok Script (only include once per page) -->
+<script async src="https://www.tiktok.com/embed.js"></script>
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:ribsarap@email.com">ribsarap@email.com</a></p>
+    <p>Phone: 0912 345 6789</p>
+    
+  </section>
+<footer>
+    <p>&copy; 2025 RibSarap. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
